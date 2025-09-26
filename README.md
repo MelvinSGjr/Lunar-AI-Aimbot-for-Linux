@@ -171,7 +171,7 @@ flowchart TD
     subgraph Linux
         A1["mss: Screen Capture"]
         B1["ultralytics.YOLO: Object Detection"]
-        C1["pyautogui + xdotool: Mouse Move"]
+        C1["pyautogui + xdotool (main): Mouse Move"]
     end
     A1 --> B1 --> C1
 ```
